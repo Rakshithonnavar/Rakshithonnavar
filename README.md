@@ -23,8 +23,8 @@ A 3-agent pipeline (Risk Fusion, Incident RAG, Emergency Responder) that detects
 **[Smart Bharat — AI-Powered Civic Companion](https://smart-bharat-civic-companion-one.vercel.app/)**
 A full-stack GenAI assistant (React + FastAPI + MongoDB) that helps citizens file complaints and discover government schemes in natural conversation — 🏆 **Top 10 nationally, PromptWars x Global Prize**
 
-**[Autonomous Insurance Claims Processing Agent](https://github.com/Rakshithonnavar/insurance-claims-agent)**
-An end-to-end FNOL processing agent using Gemini's structured JSON-mode output to extract and route claims data autonomously.
+<!--**[Autonomous Insurance Claims Processing Agent](https://github.com/Rakshithonnavar/insurance-claims-agent)**
+An end-to-end FNOL processing agent using Gemini's structured JSON-mode output to extract and route claims data autonomously.-->
 
 ---
 
