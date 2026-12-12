@@ -1,6 +1,6 @@
 ### Hi there, I'm Rakshit 👋
 
-Ex-Performance Test Engineer at **BlueYonder** — I make sure systems hold up under real-world load, and in my own time I build AI agents that ship to production.
+Ex-Performance Test Engineer at **BlueYonder** — I make sure systems hold up under real-world load, and in my own time I build AI agents that ship to production
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=rakshithonnavar&label=Profile%20views&color=0e75b6&style=flat" alt="rakshithonnavar" />
