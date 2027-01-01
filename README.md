@@ -89,6 +89,6 @@ A full-stack GenAI assistant (React + FastAPI + MongoDB) that helps citizens fil
 ### 🎖️ Achievements
 
 - 🏆 **Top 10 Nationally** — Smart Bharat at PromptWars x Global Prize
-- 🤖 **Production AI Systems** — SENTINEL, Smart Bharat, Insurance Claims Agent
+- 🤖 **Production AI Systems** — SENTINEL, Smart Bharat, Insurance Claims Agent , SQL-Pilot
 - ⚙️ **Enterprise Performance Engineering** — TMS APIs at BlueYonder (JMeter, Kafka, JVM optimization)
 - 🔐 **Full-Stack Development** — React, FastAPI, MongoDB, Docker, Kubernetes
